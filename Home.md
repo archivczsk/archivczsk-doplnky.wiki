@@ -1,1 +1,1 @@
-Wiki je dostupná https://github.com/archivczsk/archivczsk/wiki
+Wiki je dostupná na https://github.com/archivczsk/archivczsk/wiki
